@@ -280,7 +280,7 @@ entrainer_arbre <- function(base_prete,
     min_individus <- max(4L, as.integer(round(nrow(df) * 0.05)))
     controle <- rpart.control(
       maxdepth = max_questions,
-      cp = 0.001,
+      cp = 1e-11,
       minsplit = min_individus,
       minbucket = max(2L, floor(min_individus / 2))
     )
@@ -308,7 +308,7 @@ entrainer_arbre <- function(base_prete,
     
     min_individus <- max(4L, as.integer(round(nrow(df) * 0.05)))
     controle <- rpart.control(
-      cp = 0.001,
+      cp = 1e-11,
       minsplit = min_individus,
       minbucket = max(2L, floor(min_individus / 2))
     )
